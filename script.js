@@ -84,7 +84,7 @@ const sections = [
         description:
           "Тези у збірнику 2026. Автори: Шемет Даніїл, Умрик Марія.",
         status: "Опубліковано",
-        href: "ЗБІРНИК 2026.pdf",
+        href: "https://enpuirb.udu.edu.ua/server/api/core/bitstreams/3372ad1e-02fb-4270-8896-495a44b5dce3/content",
       },
     ],
   },
