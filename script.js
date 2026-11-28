@@ -10,7 +10,7 @@ const sections = [
         title:
           "ПІДГОТОВКА МАЙБУТНІХ УЧИТЕЛІВ ІНФОРМАТИКИ ДО ІНТЕГРАЦІЇ ШТУЧНОГО ІНТЕЛЕКТУ У НАВЧАЛЬНИЙ ПРОЦЕС НА ПРИКЛАДІ ЧАТ-БОТА",
         description:
-          "Стаття у журналі Open Educational E-Environment of Modern University. ",
+          "Шемет Д. А. Відкрите освітнє е-середовище сучасного університету. 2025. № 19. С. 255–271.",
         status: "Опубліковано",
         href: "https://openedu.kubg.edu.ua/journal/index.php/openedu/article/view/608",
         extraLinks: [
@@ -43,6 +43,21 @@ const sections = [
           },
         ],
         tags: ["AI policy"],
+      },
+      {
+        title:
+          "ЕВОЛЮЦІЯ ОСВІТНІХ ЦІЛЕЙ НАВЧАННЯ ШКІЛЬНОЇ ІНФОРМАТИКИ В ЕПОХУ ШТУЧНОГО ІНТЕЛЕКТУ",
+        description:
+          "Стаття у журналі «Проблеми сучасного підручника». Автори: Марія Умрик, Даніїл Шемет. 2026. № 37. С. 106–118.",
+        status: "Опубліковано",
+        href: "https://ipvid.org.ua/index.php/psp/article/view/917",
+        extraLinks: [
+          {
+            label: "DOI: 10.32405/2411-1309-2026-37-106-118",
+            href: "https://doi.org/10.32405/2411-1309-2026-37-106-118",
+          },
+        ],
+        tags: ["AI в освіті"],
       },
       {
         title:
@@ -140,20 +155,26 @@ const sections = [
     items: [
       {
         title:
-          "Y. Gao et al. “Retrieval-Augmented Generation for Large Language Models: A Survey”",
+          "Gao Y., Xiong Y., Gao X. et al. Retrieval-Augmented Generation for Large Language Models: A Survey",
         description:
-          "Оглядова праця з класифікацією підходів RAG для великих мовних моделей.",
+          "arXiv. 2023. Оглядова праця з класифікацією підходів RAG для великих мовних моделей.",
         status: "Література",
         href: "https://arxiv.org/abs/2312.10997",
         tags: ["RAG"],
       },
       {
         title:
-          "Lewis, P. et al. Retrieval-augmented generation for knowledge-intensive NLP tasks",
+          "Lewis P., Perez E., Piktus A. et al. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
         description:
-          "Одна з перших робіт, де запропоновано архітектуру RAG як поєднання інформаційного пошуку та генеративної моделі.",
+          "Advances in Neural Information Processing Systems. 2020. Vol. 33. P. 9459–9474.",
         status: "Література",
         href: "https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html",
+        extraLinks: [
+          {
+            label: "PDF",
+            href: "https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf",
+          },
+        ],
         tags: ["RAG"],
       },
       {
@@ -175,12 +196,12 @@ const sections = [
         tags: ["RAG"],
       },
       {
-        title: "UNESCO. AI competency framework for teachers",
+        title: "Miao F., Cukurova M. AI Competency Framework for Teachers",
         description:
-          "Рамка компетентностей учителів щодо використання штучного інтелекту.",
+          "Paris: UNESCO, 2024. Рамка компетентностей учителів щодо використання штучного інтелекту.",
         status: "Література",
         href: "https://www.unesco.org/en/articles/ai-competency-framework-teachers",
-        tags: ["Політики"],
+        tags: ["Політики", "Компетентності & AI"],
       },
       {
         title:
@@ -208,6 +229,230 @@ const sections = [
         status: "Література",
         href: "https://doi.org/10.28925/2414-0325.2025.1813",
         tags: ["Компетентності & AI"],
+      },
+      {
+        title: "Council of the European Union. Council Recommendation of 22 May 2018 on Key Competences for Lifelong Learning (2018/C 189/01)",
+        description: "Official Journal of the European Union. 2018.",
+        status: "Література",
+        href: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018H0604(01)",
+        tags: ["Нормативні документи"],
+      },
+      {
+        title: "Кабінет Міністрів України. Про схвалення Концепції розвитку цифрових компетентностей та затвердження плану заходів з її реалізації",
+        description: "Розпорядження від 03.03.2021 № 167-р.",
+        status: "Література",
+        href: "https://zakon.rada.gov.ua/laws/show/167-2021-%D1%80",
+        tags: ["Нормативні документи"],
+      },
+      {
+        title: "European Commission, Joint Research Centre. DigComp 3.0: European Digital Competence Framework – Fifth Edition",
+        description: "2025. Європейська рамка цифрової компетентності, п’яте видання.",
+        status: "Література",
+        href: "https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/digital-competence-framework-digcomp/digcomp-30_en",
+        tags: ["Цифрові компетентності"],
+      },
+      {
+        title: "Redecker C. European Framework for the Digital Competence of Educators: DigCompEdu",
+        description: "Luxembourg: Publications Office of the European Union, 2017.",
+        status: "Література",
+        href: "https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/digcompedu_en",
+        tags: ["Цифрові компетентності"],
+      },
+      {
+        title: "UNESCO. UNESCO ICT Competency Framework for Teachers. Version 3",
+        description: "Paris: UNESCO, 2018.",
+        status: "Література",
+        href: "https://www.unesco.org/en/digital-competencies-skills/ict-cft",
+        tags: ["Цифрові компетентності"],
+      },
+      {
+        title: "Miao F., Shiohira K., Lao N. AI Competency Framework for Students",
+        description: "Paris: UNESCO, 2024.",
+        status: "Література",
+        href: "https://www.unesco.org/en/articles/ai-competency-framework-students",
+        tags: ["Політики", "Компетентності & AI"],
+      },
+      {
+        title: "Міністерство освіти і науки України. Про затвердження професійного стандарту «Вчитель закладу загальної середньої освіти»",
+        description: "Наказ від 29.08.2024 № 1225.",
+        status: "Література",
+        href: "https://mon.gov.ua/npa/pro-zatverdzhennia-profesiinoho-standartu-vchytel-zakladu-zahalnoi-serednoi-osvity",
+        tags: ["Нормативні документи"],
+      },
+      {
+        title: "UNESCO. Recommendation on the Ethics of Artificial Intelligence",
+        description: "Ухвалено 23 листопада 2021 року.",
+        status: "Література",
+        href: "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+        tags: ["Політики", "Етика та безпека ШІ"],
+      },
+      {
+        title: "Miao F., Holmes W. Guidance for Generative AI in Education and Research",
+        description: "Paris: UNESCO, 2023.",
+        status: "Література",
+        href: "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+        tags: ["Політики", "AI в освіті"],
+      },
+      {
+        title: "Верховна Рада України. Про захист персональних даних",
+        description: "Закон України від 01.06.2010 № 2297-VI.",
+        status: "Література",
+        href: "https://zakon.rada.gov.ua/laws/show/2297-17",
+        tags: ["Нормативні документи", "Етика та безпека ШІ"],
+      },
+      {
+        title: "Ng D. T. K., Leung J. K. L., Chu S. K. W., Qiao M. S. Conceptualizing AI Literacy: An Exploratory Review",
+        description: "Computers and Education: Artificial Intelligence. 2021. Vol. 2. Article 100041. DOI: 10.1016/j.caeai.2021.100041.",
+        status: "Література",
+        href: "https://doi.org/10.1016/j.caeai.2021.100041",
+        tags: ["Компетентності & AI"],
+      },
+      {
+        title: "Sperling K., Stenberg C.-J., McGrath C., Åkerfeldt A., Heintz F., Stenliden L. In Search of Artificial Intelligence (AI) Literacy in Teacher Education: A Scoping Review",
+        description: "Computers and Education Open. 2024. Vol. 6. Article 100169. DOI: 10.1016/j.caeo.2024.100169.",
+        status: "Література",
+        href: "https://doi.org/10.1016/j.caeo.2024.100169",
+        tags: ["Компетентності & AI"],
+      },
+      {
+        title: "Celik I. Towards Intelligent-TPACK: An Empirical Study on Teachers’ Professional Knowledge to Ethically Integrate Artificial Intelligence (AI)-Based Tools into Education",
+        description: "Computers in Human Behavior. 2023. Vol. 138. Article 107468. DOI: 10.1016/j.chb.2022.107468.",
+        status: "Література",
+        href: "https://doi.org/10.1016/j.chb.2022.107468",
+        tags: ["Компетентності & AI", "Етика та безпека ШІ"],
+      },
+      {
+        title: "Karpukhin V., Oguz B., Min S. et al. Dense Passage Retrieval for Open-Domain Question Answering",
+        description: "Proceedings of EMNLP. 2020. P. 6769–6781. DOI: 10.18653/v1/2020.emnlp-main.550.",
+        status: "Література",
+        href: "https://aclanthology.org/2020.emnlp-main.550/",
+        tags: ["RAG", "Інформаційний пошук"],
+      },
+      {
+        title: "Guu K., Lee K., Tung Z., Pasupat P., Chang M. Retrieval Augmented Language Model Pre-Training",
+        description: "Proceedings of ICML. 2020. P. 3929–3938.",
+        status: "Література",
+        href: "https://proceedings.mlr.press/v119/guu20a.html",
+        tags: ["RAG"],
+      },
+      {
+        title: "Robertson S., Zaragoza H. The Probabilistic Relevance Framework: BM25 and Beyond",
+        description: "Foundations and Trends in Information Retrieval. 2009. Vol. 3, no. 4. P. 333–389. DOI: 10.1561/1500000019.",
+        status: "Література",
+        href: "https://doi.org/10.1561/1500000019",
+        tags: ["Інформаційний пошук"],
+      },
+      {
+        title: "Es S., James J., Espinosa Anke L., Schockaert S. RAGAs: Automated Evaluation of Retrieval Augmented Generation",
+        description: "Proceedings of EACL: System Demonstrations. 2024. P. 150–158. DOI: 10.18653/v1/2024.eacl-demo.16.",
+        status: "Література",
+        href: "https://aclanthology.org/2024.eacl-demo.16/",
+        tags: ["RAG", "Оцінювання RAG"],
+      },
+      {
+        title: "Lang G., Gürpinar T. AI-Powered Learning Support: A Study of Retrieval-Augmented Generation (RAG) Chatbot Effectiveness in an Online Course",
+        description: "Information Systems Education Journal. 2025. Vol. 23, no. 2. P. 4–13. DOI: 10.62273/ZKLK5988.",
+        status: "Література",
+        href: "https://isedj.org/2025-23/n2/ISEDJv23n2p4.html",
+        tags: ["RAG", "AI в освіті"],
+      },
+      {
+        title: "Edge D., Trinh H., Cheng N. et al. From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+        description: "arXiv. 2024; оновлено 2025.",
+        status: "Література",
+        href: "https://arxiv.org/abs/2404.16130",
+        tags: ["RAG"],
+      },
+      {
+        title: "Asai A., Wu Z., Wang Y., Sil A., Hajishirzi H. Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+        description: "International Conference on Learning Representations. 2024.",
+        status: "Література",
+        href: "https://proceedings.iclr.cc/paper_files/paper/2024/hash/25f7be9694d7b32d5cc670927b8091e1-Abstract-Conference.html",
+        tags: ["RAG"],
+      },
+      {
+        title: "Liu N. F., Lin K., Hewitt J. et al. Lost in the Middle: How Language Models Use Long Contexts",
+        description: "Transactions of the Association for Computational Linguistics. 2024. Vol. 12. P. 157–173. DOI: 10.1162/tacl_a_00638.",
+        status: "Література",
+        href: "https://aclanthology.org/2024.tacl-1.9/",
+        tags: ["RAG"],
+      },
+      {
+        title: "Singh A., Ehtesham A., Kumar S., Khoei T. T., Vasilakos A. V. Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG",
+        description: "arXiv. 2025; оновлено 2026.",
+        status: "Література",
+        href: "https://arxiv.org/abs/2501.09136",
+        tags: ["RAG"],
+      },
+      {
+        title: "Abootorabi M. M., Zobeiri A., Dehghani M. et al. Ask in Any Modality: A Comprehensive Survey on Multimodal Retrieval-Augmented Generation",
+        description: "Findings of the Association for Computational Linguistics: ACL 2025. 2025. P. 16776–16809. DOI: 10.18653/v1/2025.findings-acl.861.",
+        status: "Література",
+        href: "https://aclanthology.org/2025.findings-acl.861/",
+        tags: ["RAG"],
+      },
+      {
+        title: "OWASP Foundation. RAG Security Cheat Sheet",
+        description: "OWASP Cheat Sheet Series. Без дати публікації на вебсторінці; дата звернення: 17.10.2026.",
+        status: "Література",
+        href: "https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html",
+        tags: ["RAG", "Етика та безпека ШІ"],
+      },
+      {
+        title: "Zou W., Geng R., Wang B., Jia J. PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models",
+        description: "34th USENIX Security Symposium. 2025. P. 3827–3844.",
+        status: "Література",
+        href: "https://www.usenix.org/conference/usenixsecurity25/presentation/zou-poisonedrag",
+        tags: ["RAG", "Етика та безпека ШІ"],
+      },
+      {
+        title: "Nogueira R., Cho K. Passage Re-ranking with BERT",
+        description: "arXiv. 2019.",
+        status: "Література",
+        href: "https://arxiv.org/abs/1901.04085",
+        tags: ["Інформаційний пошук"],
+      },
+      {
+        title: "Thakur N., Reimers N., Rücklé A., Srivastava A., Gurevych I. BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models",
+        description: "Proceedings of the NeurIPS Datasets and Benchmarks Track. 2021. Vol. 1.",
+        status: "Література",
+        href: "https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/hash/65b9eea6e1cc6bb9f0cd2a47751a186f-Abstract-round2.html",
+        tags: ["Інформаційний пошук", "Оцінювання RAG"],
+      },
+      {
+        title: "Li Z., Wang Z., Wang W., Hung K., Xie H., Wang F. L. Retrieval-augmented generation for educational application: A systematic survey",
+        description: "Computers and Education: Artificial Intelligence. 2025. Vol. 8. Article 100417. DOI: 10.1016/j.caeai.2025.100417.",
+        status: "Література",
+        href: "https://doi.org/10.1016/j.caeai.2025.100417",
+        tags: ["RAG", "AI в освіті"],
+      },
+      {
+        title: "Swacha J., Gracel M. Retrieval-Augmented Generation (RAG) Chatbots for Education: A Survey of Applications",
+        description: "Applied Sciences. 2025. Vol. 15, no. 8. Article 4234. DOI: 10.3390/app15084234.",
+        status: "Література",
+        href: "https://doi.org/10.3390/app15084234",
+        tags: ["RAG", "AI в освіті"],
+      },
+      {
+        title: "Slade J. J., Hyk A., Gurung R. A. R. Transforming Learning: Assessing the Efficacy of a Retrieval-Augmented Generation System as a Tutor for Introductory Psychology",
+        description: "Proceedings of the Human Factors and Ergonomics Society Annual Meeting. 2024. Vol. 68, no. 1. P. 1827–1830. DOI: 10.1177/10711813241275509.",
+        status: "Література",
+        href: "https://doi.org/10.1177/10711813241275509",
+        tags: ["RAG", "AI в освіті"],
+      },
+      {
+        title: "Németh R., Tátrai A., Szabó M., Zaletnyik P. T., Tamási Á. Exploring the use of retrieval-augmented generation models in higher education: A pilot study on artificial intelligence-based tutoring",
+        description: "Social Sciences & Humanities Open. 2025. Vol. 12. Article 101751. DOI: 10.1016/j.ssaho.2025.101751.",
+        status: "Література",
+        href: "https://doi.org/10.1016/j.ssaho.2025.101751",
+        tags: ["RAG", "AI в освіті"],
+      },
+      {
+        title: "Thoeni A., Fryer L. K. AI chatbots in higher education: Comparing expectations to evidence",
+        description: "Computers in Human Behavior Reports. 2026. Vol. 22. Article 101061. DOI: 10.1016/j.chbr.2026.101061.",
+        status: "Література",
+        href: "https://doi.org/10.1016/j.chbr.2026.101061",
+        tags: ["AI в освіті"],
       },
     ],
   },
